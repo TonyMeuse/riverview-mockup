@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riverview Kennels mockup</title>
+<meta name="claude:search" content="A website mockup for Riverview Kennels, a dog and cat boarding and daycare business. Visitors see large dog photos, rates, a photo gallery with filters, what to know before a stay, and text or call links. Charcoal, turquoise and off-white look. Also known as a kennel home page redesign.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Riverview Kennels mockup">
+<meta property="og:description" content="A new look for the website, for Wendy to review.">
+<meta property="og:image" content="https://tonymeuse.github.io/riverview-mockup/img/preview.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--night:#252c3a;--deep:#1b212c;--door:#45c1c8;--link:#0b6670;--red:#c3283a;--paper:#f7f7f4;--ink:#222834;--soft:#555e6d;--line:#d5d8d8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Source Sans 3",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,"Arial Rounded MT Bold",Arial,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,60px);font-weight:700;letter-spacing:-.015em}
+h2{font-size:clamp(28px,3.4vw,42px);font-weight:700;letter-spacing:-.01em}
+h3{font-size:21px;font-weight:600}
+p{margin:0;max-width:62ch}
+a{color:var(--link)}
+img{display:block;width:100%;object-fit:cover}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(48px,7vw,92px)}
+.dark{background:var(--night);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border-radius:8px;border:2px solid var(--door);background:var(--door);color:#10202a;font:600 18px Rubik,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#63d0d6;border-color:#63d0d6}
+.btn.line{background:none;color:#fff}.btn.line:hover{background:#ffffff1c}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.note{background:var(--deep);color:#d4dae3;font-size:14px;text-align:center;padding:7px 18px}
+.ask{display:inline-block;background:#fff;color:var(--red);border:1px dashed var(--red);border-radius:5px;padding:1px 8px;font-size:15px;font-weight:600}
+
+header{position:sticky;top:0;z-index:5;background:var(--night);color:#fff}
+header .in{display:flex;align-items:center;gap:26px;min-height:68px}
+header b{font:700 21px Rubik,Arial,sans-serif;margin-right:auto}
+header a{color:#fff;text-decoration:none}
+header nav{display:flex;gap:24px}header nav a{padding:12px 0}header nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:44px;font-size:16px;padding:6px 18px;color:#10202a}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);background:var(--night);color:#fff}
+.hero>div{padding:clamp(36px,5vw,76px) clamp(24px,4vw,64px) clamp(36px,5vw,76px) max(5vw,18px,calc((100vw - 1240px)/2 + 5vw - 8px));align-self:center;display:grid;gap:22px}
+.hero p{font-size:20px;color:#e1e6ec}
+.hero .from{font:600 18px/1.4 Rubik,Arial,sans-serif;color:#fff}
+.hero img{height:100%;min-height:520px;max-height:700px;object-position:50% 30%}
+
+.why{background:var(--door);color:#10202a}
+.why .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px);padding-block:34px}
+.why h3{font-size:23px;margin-bottom:6px}
+
+.day{column-gap:10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:34px}
+.day img{aspect-ratio:3/4}
+.day div{padding:18px 22px 0 0}
+.day h3{margin-bottom:5px}
+.day p{color:var(--soft)}
+.also{max-width:none;margin-top:34px;padding-top:20px;border-top:1px solid var(--line)}
+
+.meet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--night);color:#fff}
+.meet img{height:100%;min-height:440px;max-height:600px}
+.meet>div{align-self:center;padding:clamp(36px,5vw,72px) max(5vw,18px) clamp(36px,5vw,72px) clamp(24px,4vw,64px);display:grid;gap:18px;justify-items:start}
+
+.rates{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:28px}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;font-weight:600;padding:10px 8px 10px 0;color:var(--soft);vertical-align:bottom;line-height:1.25}
+tbody th{vertical-align:middle;color:var(--ink);font:600 20px Rubik,Arial,sans-serif;white-space:nowrap}
+tr{border-bottom:1px solid var(--line)}thead tr{border-bottom:3px solid var(--ink)}
+td{padding:16px 8px 16px 0;font:700 clamp(24px,3vw,34px) Rubik,Arial,sans-serif}
+td:last-child{font-size:20px;font-weight:500;color:var(--soft)}
+.gift{display:grid;gap:14px}.gift img{aspect-ratio:5/3;border-radius:8px;object-position:50% 46%}
+
+.before{background:#e4eeee}
+.before ul{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,4vw,56px)}
+.before li{display:grid;gap:8px;align-content:start;justify-items:start}
+
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.tabs button{min-height:44px;padding:6px 18px;border-radius:8px;border:1.5px solid #8e99aa;background:none;color:#fff;font:500 16px Rubik,Arial,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#grid button{border:0;padding:0;background:var(--deep);cursor:zoom-in;border-radius:4px;overflow:hidden}
+#grid img{aspect-ratio:1}
+#more{margin-top:22px}
+dialog{border:0;padding:0;background:#11151d;color:#fff;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+dialog img{width:100%;height:100%;object-fit:contain}
+dialog>div{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:12px 16px}
+dialog p{flex:1 1 100%;max-width:none;text-align:center}
+dialog .btn{min-height:44px;font-size:16px;padding:6px 18px}
+
+.say{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.say div{border:1.5px dashed #9aa3ad;border-radius:8px;padding:26px 22px;color:var(--soft);min-height:130px}
+
+.find{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--night);color:#fff}
+.find>div{padding:clamp(40px,6vw,84px) clamp(24px,4vw,64px) clamp(40px,6vw,84px) max(5vw,18px,calc((100vw - 1240px)/2 + 5vw - 8px));display:grid;gap:20px;align-self:center}
+.find img{height:100%;min-height:460px;max-height:680px}
+.find .big{font:700 clamp(30px,4vw,46px)/1.1 Rubik,Arial,sans-serif;color:#fff;text-decoration:none}
+.find a:not(.btn):not(.big){color:#8fe0e4}
+address{font-style:normal;font-size:19px}
+footer{background:var(--deep);color:#c9d0da;font-size:15px;padding-block:24px}
+.bar{display:none}
+
+@media(max-width:900px){header nav{display:none}.day{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.rates{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){
+.hero,.meet,.find{grid-template-columns:minmax(0,1fr)}
+.hero>div,.meet>div,.find>div{padding-inline:max(5vw,18px)}
+.hero picture{order:-1}.hero .btn.line{display:none}.hero .btn{width:100%}
+.hero img{min-height:0;height:auto;aspect-ratio:1.45}
+.meet img,.find img{min-height:0;height:auto;aspect-ratio:1.15}
+.why .in,.before ul,.say{grid-template-columns:minmax(0,1fr)}
+.say div{min-height:0}
+.day div{padding-right:14px}
+#grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+header .btn{display:none}header .in{min-height:56px}
+td,tbody th{padding-right:4px}tbody th{font-size:17px}thead{font-size:15px}
+footer{padding-bottom:96px}
+.bar{display:grid;grid-template-columns:1fr 1.5fr;gap:10px;position:fixed;inset:auto 0 0;z-index:5;background:var(--deep);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="note">Mockup, not the live site. Red dashed labels mark details Wendy needs to supply.</div>
+<header><div class="in"><b>Riverview Kennels</b>
+<nav><a href="#day">The stay</a><a href="#rates">Rates</a><a href="#before">Before you come</a><a href="#photos">Photos</a><a href="#find">Find us</a></nav>
+<a class="btn" href="sms:+19027781383">Text to book</a></div></header>
+
+<main>
+<section class="hero"><div>
+<h1>Dog and cat boarding by the river in Clare</h1>
+<p>Daycare and overnight stays at our home on Maza Road, with room to run and company all day.</p>
+<p class="from">From $25 for daycare, $35 overnight</p>
+<div class="btns"><a class="btn" href="sms:+19027781383">Text Wendy to book</a><a class="btn line" href="tel:+19027781383">Call (902) 778-1383</a></div>
+</div><picture><source media="(max-width:680px)" srcset="img/lineup.webp"><img src="img/hero.webp" alt="Dogs lined up on a wooden platform in the kennel yard, looking out under a blue sky"></picture></section>
+
+<section class="why"><div class="in">
+<div><h3>We live here</h3><p>The owners are on the property day and night.</p></div>
+<div><h3>Open every day</h3><p>Seven days a week and all holidays, with flexible hours.</p></div>
+<div><h3>Cameras on 24/7</h3><p>The kennels are monitored around the clock.</p></div>
+</div></section>
+
+<section class="band" id="day"><div class="in">
+<h2>What a stay looks like</h2>
+<div class="day">
+<article><img src="img/28.webp" alt="Dogs exploring the yard and climbing the wooden ramps" loading="lazy"><div><h3>Run</h3><p>A large outdoor yard with ramps to climb and friends to chase.</p></div></article>
+<article><img src="img/4.webp" style="object-position:12% 50%" alt="Dogs on a ramp with blue pools in the yard behind them" loading="lazy"><div><h3>Cool off</h3><p>A pool for the hot days of summer.</p></div></article>
+<article><img src="img/12.webp" style="object-position:40% 50%" alt="Two big dogs lying together in the shelter" loading="lazy"><div><h3>Rest</h3><p>A covered shelter and 10×14 covered kennels, out of the sun and rain.</p></div></article>
+<article><img src="img/18.webp" alt="Clean indoor kennel room with individual sleeping kennels" loading="lazy"><div><h3>Sleep</h3><p>Individual sleeping kennels indoors, with a heat pump and air conditioning.</p></div></article>
+</div>
+<p class="also"><b>Cats are welcome too.</b> Text us about your cat and we'll work out the stay.</p>
+</div></section>
+
+<section class="meet"><img src="img/0.webp" style="object-position:60% 55%" alt="The charcoal kennel building with its turquoise door, on a green lawn" loading="lazy"><div>
+<h2>Meet Wendy</h2>
+<p>Wendy Gaudet owns Riverview Kennels and lives on the property.</p>
+<p><span class="ask">Wendy to add</span> A few sentences: how the kennel started, the family's own animals, and what a good day with the dogs looks like. A photo of Wendy with a dog would go here.</p>
+</div></section>
+
+<section class="band" id="rates"><div class="in">
+<h2>Rates</h2>
+<div class="rates"><div>
+<table><thead><tr><th scope="col">Pets</th><th scope="col">Daycare</th><th scope="col">Overnight</th><th scope="col">Pickup after 1 PM</th></tr></thead>
+<tbody>
+<tr><th scope="row">1 dog</th><td>$25</td><td>$35</td><td>+ $10</td></tr>
+<tr><th scope="row">2 dogs</th><td>$35</td><td>$45</td><td>+ $15</td></tr>
+<tr><th scope="row">3 dogs</th><td>$45</td><td>$65</td><td>+ $20</td></tr>
+<tr><th scope="row">Cats</th><td colspan="3"><span class="ask" style="font-family:'Source Sans 3',Arial,sans-serif">Wendy to add cat rates</span></td></tr>
+</tbody></table>
+<p style="margin-top:16px;color:var(--soft)">The late pickup fee applies to overnight stays only.</p>
+</div><div class="gift"><img src="img/23.webp" alt="A Riverview Kennels gift certificate on a holiday wreath" loading="lazy"><h3>Gift certificates</h3><p>A good present for anyone with a dog and a trip coming up. Text us to get one.</p></div></div>
+</div></section>
+
+<section class="band before" id="before"><div class="in">
+<h2>Before you come</h2>
+<ul>
+<li><h3>Vaccinations</h3><p>All pets must be fully vaccinated before boarding.</p></li>
+<li><h3>Drop-off and pickup</h3><p>There are no set hours, so text us a time that suits you. Pick up by 1:00 PM after an overnight stay to avoid the late fee.</p></li>
+<li><h3>What to bring</h3><p>Suggested: your pet's own food, any medication, a leash, and a blanket that smells like home.</p><span class="ask">Wendy to confirm this list</span></li>
+</ul></div></section>
+
+<section class="band dark" id="photos"><div class="in">
+<h2>Photos from the kennel</h2>
+<div class="tabs" id="tabs" role="group" aria-label="Choose photos"></div>
+<div id="grid"></div>
+<button class="btn line" id="more" type="button">Show all photos</button>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>What owners say</h2>
+<div class="say"><div><span class="ask">Real review needed</span></div><div><span class="ask">Real review needed</span></div><div><span class="ask">Real review needed</span></div></div>
+</div></section>
+
+<section class="find" id="find"><div>
+<h2>Book a stay</h2>
+<p>Text us your dates and how many pets you have.</p>
+<a class="big" href="sms:+19027781383">(902) 778-1383</a>
+<div class="btns"><a class="btn" href="sms:+19027781383">Text to book</a><a class="btn line" href="tel:+19027781383">Call</a></div>
+<address>747 Maza Road, Clare, Nova Scotia<br>Next to Bangor Mill<br><a href="https://www.google.com/maps/search/?api=1&query=747+Maza+Road+Clare+Nova+Scotia">Get directions</a></address>
+<p><a href="mailto:wendygaudet@hotmail.com">wendygaudet@hotmail.com</a><br><a href="https://www.facebook.com/profile.php?id=100067222591491">Message us on Facebook</a></p>
+</div><img src="img/36.webp" style="object-position:50% 80%" alt="The kennel and its fenced yard beside the river, seen from the air in winter" loading="lazy"></section>
+</main>
+<footer><div class="in">© 2026 Riverview Kennels, Clare, Nova Scotia</div></footer>
+<div class="bar"><a class="btn line" href="tel:+19027781383">Call</a><a class="btn" href="sms:+19027781383">Text to book</a></div>
+
+<dialog id="box" aria-label="Photo"><img id="big" src="data:," alt=""><div><p id="cap"></p><button class="btn line" id="prev" type="button">Previous</button><button class="btn line" id="next" type="button">Next</button><button class="btn" id="shut" type="button">Close</button></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+// [photo number, group, description]
+const photos=[
+[33,'d','Six dogs lined up in front of the kennel'],[17,'d','A fluffy brown dog resting on the platform'],[8,'d','A happy dog mid-bark'],[1,'d','A curly pup in the hammock by the river'],
+[4,'d','Dogs on the ramp'],[10,'d','The gang under the covered shelter'],[13,'d','A snowy play day'],
+[6,'d','Carrying a favourite toy'],[7,'d','Room to run in the yard'],[9,'d','Two friends sharing a nap'],[12,'d','Resting in the shelter'],[16,'d','Ready with the ball'],[20,'d','Looking over the fence at the horse'],[21,'d','Making friends'],[22,'d','King of the ramp'],[24,'d','Toy time'],[26,'d','Snow on the nose'],[27,'d','Winter in the yard'],[28,'d','A busy yard'],[29,'d','Everyone out to play'],[30,'d','Ramps in the snow'],[31,'d','A sunny afternoon'],[32,'d','Up on the platform'],[34,'d','Sitting pretty'],[35,'d','Six dogs on the platform'],[40,'d','Waiting for a treat'],[2,'d','A puppy on a big bed'],
+[18,'k','Indoor sleeping kennels'],[19,'k','The kennel room'],[11,'k','Looking down the kennel hall'],[3,'k','The front step'],[0,'k','The kennel in summer'],[38,'k','The kennel in winter'],
+[36,'p','The kennel and river from the air'],[5,'p','Sunrise over the river'],[15,'p','The lawn'],[25,'p','A quiet winter day']];
+const tabs=[['d','Dogs at play'],['k','The kennels'],['p','The property']];
+let cur='d',all=false,list=[],at=0;
+const draw=()=>{
+ list=photos.filter(p=>p[1]===cur);
+ const show=all?list:list.slice(0,8);
+ $('tabs').innerHTML=tabs.map(t=>`<button type="button" data-t="${t[0]}" aria-pressed="${t[0]===cur}">${t[1]}</button>`).join('');
+ $('grid').innerHTML=show.map((p,i)=>`<button type="button" data-i="${i}"><img loading="lazy" src="img/${p[0]}s.webp" alt="${p[2]}"></button>`).join('');
+ $('more').hidden=show.length===list.length;$('more').style.display=$('more').hidden?'none':'';
+ $('more').textContent=`Show all ${list.length} photos`;
+};
+const open=i=>{at=(i+list.length)%list.length;const p=list[at];$('big').src=`img/${p[0]}.webp`;$('big').alt=p[2];$('cap').textContent=p[2];if(!$('box').open)$('box').showModal()};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=b.dataset.t;all=false;draw();$('tabs').querySelector(`[data-t=${cur}]`).focus()}};
+$('grid').onclick=e=>{const b=e.target.closest('button');if(b)open(+b.dataset.i)};
+$('more').onclick=()=>{all=true;draw()};
+$('prev').onclick=()=>open(at-1);$('next').onclick=()=>open(at+1);$('shut').onclick=()=>$('box').close();
+$('box').onkeydown=e=>{if(e.key==='ArrowLeft')open(at-1);if(e.key==='ArrowRight')open(at+1)};
+draw();
+}
+</script>
+</body></html>
